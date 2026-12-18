@@ -1,0 +1,14 @@
+import os
+
+BASE_DIR = "/zerodha_dashboard"
+
+KITE_API_KEY = ""
+KITE_API_SECRET = ""
+
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
+
+TOKEN_FILE = os.path.join(BASE_DIR, "kite_token.txt")
+MAX_RISK_PER_TRADE_INR = 1500
+DAILY_MAX_LOSS_INR = 3000
+REFRESH_SECONDS = 15
